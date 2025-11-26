@@ -1,4 +1,4 @@
-# AI Future Directions Assignment - Complete Solution
+# AI Future Directions Assignment 
 
 ## Overview
 This repository contains the comprehensive work for the AI Future Directions Assignment, exploring emerging AI trends, technical implementations, and ethical implications through theoretical analysis and hands-on projects.
